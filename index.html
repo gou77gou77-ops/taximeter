@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>장난택시 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 24px 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.7; font-size: 16px;
+    color: #1f2328; background: #ffffff;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .meta { color: #59636e; font-size: 14px; margin-bottom: 28px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid #d8dee4; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid #d8dee4; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; width: 30%; }
+  ul { padding-left: 20px; }
+  a { color: #0969da; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6edf3; background: #0d1117; }
+    .meta { color: #9198a1; }
+    h2 { border-top-color: #30363d; }
+    th, td { border-color: #30363d; }
+    th { background: #161b22; }
+    a { color: #4493f8; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>개인정보처리방침</h1>
+<div class="meta">장난택시 (com.susuim.taximeter) · 시행일: 2026년 12월 18일</div>
+
+<p>susuim(이하 "개발자")은 Android 앱 「장난택시」(이하 "앱")를 이용하는 분의 개인정보를 소중히 여기며, 「개인정보 보호법」과 「위치정보의 보호 및 이용 등에 관한 법률」 등 관련 법령을 지킵니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+
+<h2>1. 개발자가 수집하는 개인정보</h2>
+<p>앱에는 회원가입이나 로그인이 없고, 개발자는 서버를 운영하지 않습니다. <strong>개발자는 이용자의 위치, 이름, 연락처, 운행 기록 등 어떤 정보도 수집하거나 개발자에게 전송하지 않습니다.</strong></p>
+
+<h2>2. 위치정보</h2>
+<table>
+  <tr><th>쓰는 때</th><td>이용자가 앱 화면에서 운행을 시작한 때부터 도착을 누를 때까지만 씁니다. 운행 중에는 다른 앱을 쓰거나 화면이 꺼져 있어도 알림을 띄운 상태(포그라운드 서비스)로 씁니다. 앱은 백그라운드 위치 권한을 요청하지 않습니다.</td></tr>
+  <tr><th>쓰는 곳</th><td>위치 좌표로 달린 거리와 속도를 계산해 미터기 요금을 올리는 데만 씁니다.</td></tr>
+  <tr><th>저장과 전송</th><td>좌표는 계산하는 동안 휴대폰 메모리에서만 쓰고 파일로 저장하지 않습니다. 출발지, 도착지, 이동 경로는 기록과 영수증에 남기지 않습니다. 위치는 개발자나 광고 회사를 포함해 휴대폰 밖 어디로도 보내지 않습니다.</td></tr>
+  <tr><th>거부할 때</th><td>위치 권한은 선택입니다. 허용하지 않아도 화면이 켜져 있는 동안 시간 요금과 장난 기능을 쓸 수 있고, 거리만 잴 수 없습니다.</td></tr>
+</table>
+
+<h2>3. 휴대폰 안에만 저장하는 정보</h2>
+<ul>
+  <li><strong>승객 이름:</strong> 이용자가 출발할 때 적은 경우에만 그 운행 기록에 저장합니다. 설정에는 남기지 않습니다.</li>
+  <li><strong>운행 기록:</strong> 날짜, 달린 거리, 걸린 시간, 운행 모드, 요금과 할증 내역, 룰렛 결과, 기사님 한마디를 저장합니다.</li>
+  <li><strong>설정:</strong> 고른 지역, 모드, 테마, 직접 만든 할증과 룰렛 항목 등.</li>
+</ul>
+<p>이 정보는 휴대폰 안에만 있고 개발자에게 전송되지 않으며, Android 클라우드 백업과 기기 간 데이터 이전에서도 제외됩니다. 운행 기록은 앱의 기록 화면에서 하나씩 또는 모두 지울 수 있고, 앱을 삭제하면 모두 지워집니다.</p>
+
+<h2>4. 영수증 이미지</h2>
+<p>영수증 이미지는 이용자가 "이미지 저장"을 누르면 휴대폰 사진 폴더(Pictures/장난택시)에 저장되고, "영수증 공유"를 누르면 이용자가 고른 앱으로 보내집니다. 그 밖에는 내보내지 않습니다. 이미지에는 승객 이름, 날짜, 거리, 시간, 요금 같은 영수증 내용만 들어가며 위치, 경로, 사진 정보(EXIF)는 들어가지 않습니다. 공유한 뒤의 이미지는 이용자가 고른 앱의 방침을 따릅니다.</p>
+
+<h2>5. 광고 제공을 위해 제3자가 처리하는 정보</h2>
+<p>앱은 운영 비용을 위해 Google LLC의 광고 서비스인 <strong>Google AdMob</strong>으로 광고를 표시합니다. 앱은 광고 요청에 위치, 승객 이름, 운행 기록을 넣지 않습니다. 광고를 보여 주는 과정에서 Google Mobile Ads SDK가 아래 정보를 자동으로 수집·처리할 수 있습니다.</p>
+<table>
+  <tr><th>처리 주체</th><td>Google LLC (Google AdMob)</td></tr>
+  <tr><th>처리 항목</th><td>IP 주소와 이를 통해 추정한 대략적인 위치, 광고 ID와 앱 세트 ID 등 기기 식별자, 앱 실행·탭·동영상 조회 같은 상호작용 정보, 비정상 종료 기록과 성능 같은 진단 정보</td></tr>
+  <tr><th>처리 목적</th><td>광고 제공과 측정, 분석, 부정 광고 방지</td></tr>
+  <tr><th>보유 기간</th><td>Google의 개인정보처리방침에 따름</td></tr>
+</table>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google이 파트너 앱의 정보를 사용하는 방법</a></li>
+  <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener">Google Mobile Ads SDK가 수집하는 데이터</a></li>
+</ul>
+
+<h2>6. 앱이 사용하는 권한</h2>
+<ul>
+  <li><strong>위치(정확한 위치·대략적인 위치), 선택:</strong> 운행 중 거리와 속도를 재는 데 씁니다(2항).</li>
+  <li><strong>알림, 선택:</strong> 운행 중 알림에 지금 요금과 거리를 보여 줍니다.</li>
+  <li><strong>포그라운드 서비스(위치):</strong> 운행 중 다른 앱을 쓰거나 화면이 꺼져도 미터기가 멈추지 않게 합니다.</li>
+  <li><strong>인터넷, 네트워크 상태 확인, 광고 ID:</strong> 광고 표시에 씁니다.</li>
+  <li><strong>화면 꺼짐 방지:</strong> 운행 중 화면이 꺼지지 않게 합니다.</li>
+</ul>
+<p>위치와 알림 권한은 시스템 창을 띄우기 전에 앱 안에서 용도를 먼저 안내합니다. 휴대폰의 설정 &gt; 애플리케이션 &gt; 장난택시 &gt; 권한에서 언제든지 바꿀 수 있습니다. 카메라, 마이크, 연락처, 사진 읽기 권한은 요청하지 않습니다.</p>
+
+<h2>7. 개인정보의 제3자 제공과 처리 위탁</h2>
+<p>개발자는 이용자의 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 단, 5항의 광고 서비스는 Google이 직접 정보를 처리합니다.</p>
+
+<h2>8. 개인정보의 파기</h2>
+<p>개발자가 보관하는 개인정보는 없습니다. 휴대폰에 저장된 운행 기록은 앱의 기록 화면에서 지우거나 앱을 삭제하면 바로 지워집니다. 저장한 영수증 이미지는 사진 앱에서 지울 수 있습니다.</p>
+
+<h2>9. 이용자의 권리와 맞춤 광고 설정</h2>
+<ul>
+  <li>Android 기기의 <strong>설정 &gt; Google &gt; 광고(또는 개인정보 보호 &gt; 광고)</strong>에서 광고 ID를 재설정하거나 삭제해 맞춤 광고를 제한할 수 있습니다.</li>
+  <li>개인정보와 관련한 문의는 아래 연락처로 보내 주시면 지체 없이 답변하겠습니다.</li>
+</ul>
+
+<h2>10. 이용 대상</h2>
+<p>앱은 만 18세 이상을 대상으로 합니다. 개발자는 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+<h2>11. 재미용 안내</h2>
+<p>앱은 재미용이며 실제 요금 청구나 택시 영업에 쓸 수 없습니다.</p>
+
+<h2>12. 개인정보 보호책임자 및 문의</h2>
+<table>
+  <tr><th>책임자</th><td>susuim (개인 개발자)</td></tr>
+  <tr><th>이메일</th><td><a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></td></tr>
+</table>
+<p>개인정보 침해에 대한 신고나 상담이 필요하면 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118) 또는 개인정보분쟁조정위원회(www.kopico.go.kr, 1833-6972)에 문의할 수 있습니다.</p>
+
+<h2>13. 방침의 변경</h2>
+<p>이 방침이 바뀌는 경우 변경 내용과 시행일을 이 페이지에 게시합니다.</p>
+<p>공고일: 2026년 12월 18일 · 시행일: 2026년 12월 18일</p>
+
+<hr>
+
+<h1 id="en">Privacy Policy (English)</h1>
+<div class="meta">Jangnan Taxi (com.susuim.taximeter) · Effective: December 18, 2026</div>
+<p>Jangnan Taxi is a for-fun taxi meter app by susuim. It has no account, no login and no developer server. <strong>The developer does not collect or receive any of your information.</strong></p>
+<h2>Location</h2>
+<p>Location is used only from the moment you start a ride in the app until you tap arrive, including while you use other apps or the screen is off (shown by an ongoing notification as a foreground service). The app does not request background location permission. Coordinates are used in memory only to calculate distance and speed for the meter. They are not saved to files, starting points, destinations and routes are not kept in the history or on receipts, and location is never sent off the device, including to the developer or to advertisers. Location permission is optional; without it the time fare and fun features still work, but distance is not measured.</p>
+<h2>Data kept on your phone</h2>
+<p>The passenger name you type (saved only with that ride), ride history (date, distance, time, mode, fare and surcharges, roulette result, driver's line) and settings stay on your phone. They are excluded from Android cloud backup and device-to-device transfer. You can delete rides in the history screen; uninstalling the app deletes everything.</p>
+<h2>Receipt images</h2>
+<p>A receipt image is saved to Pictures/장난택시 only when you tap save, and sent only to the app you choose when you tap share. It contains the receipt text only, with no location, route or EXIF data.</p>
+<h2>Advertising (Google AdMob)</h2>
+<p>The app shows ads with Google AdMob. The app does not put location, passenger names or ride history in ad requests. The Google Mobile Ads SDK may automatically collect the IP address (which may be used to estimate general location), device identifiers such as the advertising ID and app set ID, app interactions and diagnostic information, for advertising, analytics and fraud prevention. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener">Google Mobile Ads SDK data disclosure</a>. You can reset or delete the advertising ID in your device settings.</p>
+<h2>Permissions</h2>
+<p>Location (precise/approximate, optional), notifications (optional), foreground service (location), internet, network state, advertising ID and wake lock. The app does not request camera, microphone, contacts or photo reading permissions.</p>
+<h2>Audience</h2>
+<p>The app is intended for users aged 18 and over. It is for fun only and cannot be used to charge real fares or operate a taxi service.</p>
+<h2>Contact</h2>
+<p>susuim (individual developer) · <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a>. Changes to this policy will be posted on this page with the effective date.</p>
+</main>
+</body>
+</html>
